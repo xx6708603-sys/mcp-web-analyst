@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-web-analyst"
+version = "0.1.0"
+description = "Offline HTML content analysis with MCP-style tools: structure introspection, main-text extraction, links/metadata, tables, and sanitization. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "mcp-web-analyst contributors" }]
+keywords = ["mcp", "html", "web-scraping", "content-extraction", "sanitizer", "llm-tools"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Text Processing :: Markup :: HTML",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/xx6708603-sys/mcp-web-analyst"
+
+[tool.setuptools.packages.find]
+where = ["src"]
